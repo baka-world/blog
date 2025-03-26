@@ -1,0 +1,6 @@
+menu:
+	首页: / #需要hexo new page index,在index/index.md填写的内容将会展现在首页上
+	文章: /list/ # 需要hexo new page list
+
+showInMenu:  # menu 中的哪些页面显示在首页中（“首页”必定显示）
+	- 文章  # 将在首页显示 文章 链接
