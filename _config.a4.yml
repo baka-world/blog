@@ -25,3 +25,34 @@ index:  # 首页相关配置
   width: small  # small | middle | big # 首页的宽度
 #favicon: /img/favicon.png
 favicon: /img/logo.png
+
+font:
+  enable: false # 是否使用字体开关功能
+  LXGWWenKai: true # 霞鹜文楷 如果关闭，中文则使用的是 思源宋体，思源宋体不提供关闭
+imageShow:
+  enable: false
+  background: /img/background2.svg # 最底部层背景
+tool:
+  darkMode: true # 暗黑模式
+  returnToTop: true # 回到顶部按钮 
+  returnToLast: true # 回退页面按钮
+  topToc: true # 文章顶部目录
+  leftToc: true # 文章左侧目录 目前仅支持大屏幕浮现
+
+footerLink: # 底部的链接自定义
+  info: © 2003-2025 china  # info这个单词不能修改，不想使用可为空
+  支持: /support/ #这里！！即是配置上一步生成的页面！！
+  # 添加链接格式举例
+  # 友链: /friends/
+  # 联系: /contact/
+  # 支持: /support/
+color:
+  enable: true # true | false
+  font: "#9e5345" # 字体颜色
+  background: "#e8e0c9" # 最底部层背景颜色
+  indexBackGround: "#efeae2" # 首页层颜色
+  postBackGround: "#efeae2" # 文章页层颜色
+  codeBackGround: "#e8e0c9"  # 代码行和块的背景色
+  codeFont: "#2e5041" # 代码块字体颜色
+  linkBeforeClick: "#2e5041" # 链接点击前的颜色，标题也是链接，所以标题颜色也在此修改
+  linkAfterClick: "#9c9caf" # 链接点击后的颜色

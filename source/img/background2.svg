@@ -1,0 +1,33 @@
+<svg id="mountain-scene" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600">
+  <!-- 渐变背景 -->
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a2a6c" />
+      <stop offset="50%" stop-color="#b21f1f" />
+      <stop offset="100%" stop-color="#fdbb2d" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#fdbb2d" stop-opacity="1" />
+      <stop offset="100%" stop-color="#fdbb2d" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <!-- 背景 -->
+  <rect width="100%" height="100%" fill="url(#skyGradient)" />
+  <!-- 太阳 -->
+  <circle id="sun" cx="1000" cy="100" r="40" fill="url(#sunGlow)" />
+  <!-- 远山 -->
+  <path id="far-mountains" d="M0,400 L100,350 L200,380 L300,320 L400,360 L500,300 L600,340 L700,290 L800,330 L900,280 L1000,310 L1100,270 L1200,300 L1200,600 L0,600 Z" fill="#3a4a6c" />
+  <!-- 中景山 -->
+  <path id="mid-mountains" d="M0,450 L50,420 L150,440 L250,400 L350,430 L450,390 L550,420 L650,380 L750,410 L850,370 L950,400 L1050,360 L1150,390 L1200,380 L1200,600 L0,600 Z" fill="#2a3a5c" />
+  <!-- 近山 -->
+  <path id="near-mountains" d="M0,500 L100,470 L200,490 L300,450 L400,480 L500,440 L600,470 L700,430 L800,460 L900,420 L1000,450 L1100,410 L1200,440 L1200,600 L0,600 Z" fill="#1a2a4c" />
+  <!-- 树林 -->
+  <g id="forest">
+    <!-- 这里会通过JS动态生成树木 -->
+  </g>
+  <!-- 燕子群 -->
+  <g id="swallows">
+    <!-- 这里会通过JS动态生成燕子 -->
+  </g>
+</svg>
+
